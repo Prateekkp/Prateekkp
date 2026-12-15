@@ -52,8 +52,7 @@
     "Flask",
     "Git",
     "MySQL",
-    "PostgreSQL",
-    "MongoDB"
+    "PostgreSQL"
   ],
   "projects": [
     {
@@ -88,7 +87,7 @@
   "links": [
     {
       "label": "Instagram",
-      "url": "https://www.instagram.com/prateekkp/",
+      "url": "https://www.instagram.com/prateeek_kp/",
       "icon": "instagram"
     },
     {
@@ -103,7 +102,7 @@
     },
     {
       "label": "Email",
-      "url": "mailto:prateek@example.com",
+      "url": "mailto:prateekkumarprasad15@gmail.com",
       "icon": "email"
     }
   ]
