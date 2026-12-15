@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 84" width="300" height="84" role="img" aria-label="GitHub">
+  <title>GitHub</title>
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAPYABAAAAAAB+wAAAN8AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AVBEICoN8gzQLGAABNgIkAywEIAWEPgcgDAcbcgbILgps9xRF2BIiZVgd4xUTr5qLh//s/r99qvup69PsrwEjSBGcjqNxSKzcF0NF9NGcXsfkioo54QLwNymTsQNUU3rGTqj2v39A2Qb4T4fdhZOboa4u1V970dYTwEwoxrFa8TiUvKVbugUoBqU0OqATzDzIY0KWQXeTA3X1tkAvQAjdQgDCjKEy6h3Bpi3hNJwo4X8wwS1C2XNeciZajOAKcbAOSeCM/wk2NMeZ53ADOLkAyoxrrU5JdE+X6ai4QwfppnQUsDPbHCcwxjqQ6OH7hj+0YwOAV4yzLP6pQfHPZo0Dwf2ftElT0vsY51AI3RIG2ccke5ec0lkIcNqFaCDoK0zx5EghpOgHECiQoow7SC8gNc/GCSBeAwnFwanAuAfWAb10S0rj+DV0Lf+HcXwNavFZ91xXCj4Ksex7fUEGQ4Bu3IGnMAwYxAsSDy4nHQIxqdfQPtXAARcn39RqRXFdu51vbjZV17WqmxrStc18czuiiuzaRiN35JSLXFZFleDCmF6pOrKDedp1a8pc2ziswitBPKCyit4p6x0oA60Fsipdm7OTeSbvH8xvb5xx00tx3cv55hdd+8Lcng0nGcxVMkiZK+AmiqoZTRWyiBGUy0WRWAijaDCLoLHia/3d4+sWVsdaoPL+Mct2y45x8/ft9gn1bNrvxx/uus1dD8SVgx6wZIBOccPa7wnKbRJxkDTxvk7usBEs9r6GAGTqv+sfrcvGs7XO1miIpX/qu+8+5u4P6w83rnW/15Q9J543QdViFcMZm51gsPK3aD4B1Q3j9wtFSak0KRImYG+KQ3Sq+tKtFRwCaWbR43ACaUlZHdecf+L1ql+7i+Jb+ODtB+8Cr7//5k9/LjczHVV8jk4JBP83n46aoBs7hoBfyukoRQl5qEDZM5OxTTkN+Eogu1O3J3QK/PcKCdlNClH24AV/VEIY5V9I+nhdKKzyLJRmaQkdRgjznWaQGYJehgilPl4X+uqlItvPGWpjQ8hIwAIy0MXJaepq61gIalqgzCBdI3MR4wxnTCOpqW1pAJnJapqZ62K7JIy0jAwM23MS7k0S2zBRXIIorsu7G4Nf2E4bm9iafdGSMNJHSCLdgeYQT14YNzPW08TZupC0tNAxNrMoJT8SLUwaC5x0dNq6Ju1batDijA3pLhhV992iwj7fv//PCITKZ+J/Vt4KAAAA') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAPMABAAAAAAB8AAAANyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAVBEICoN8gyoLGAABNgIkAywEIAWEJgcgDAcbPgbIngNuywznpRNOFoL8FNHazz1cy3/Ew/dr5Z/7enZqtjtApKJSUUCoSCHanUggG1bMY0RIMXwgl/r9/8/97neDqDZ5w2xDzPb3xWdviEXPeGhkzk+IlURq0P9l/oWXHe5YgZZqWh5FHEYRHNDzsIHT8fZF3wUfZpzdp/Goe6xvAUV+7hEMKLCBJxiINehuYiCvnq+zBVoBQqgJAbAxglyvS3STpozPg1UFSjBCjcDS61+8gcc5cCMWLRgrBjslwYri2LBZyID1BKDic260Kon2+kpalhrQRNpLy4CZ6fRYjo5ekGjmGYZ/w4wJAE7rR8t+/f+M7FfU9wPdqf9IQ9Iv+jEJoSahEz0G0e9encA6rN3BZ3RthU6MMiFFO4BAgqimBkjLQPodJGToxCDQidE4oJWapKKfYWFJWgn9DAlLwqXymwdlLlMZBQAIUdIWFKALUMNhXEI3oBMAIaSSKAmBGNSqsI29Ywcnv/feMNTfK67OkdenuOyQWoa8WqjLo9DybBemIhVZUcmzPK3ae7Emh7ypsKgYVl/ignG3mWpdCHDqoDCP1qnQ2lSYGkMU8tQiC6u4r9jenO2//d6qqzfHvgItDcI2uIZp3Wa7udYtcN/gUIxp2+JOmChCGupBuwjF0ehR5j/Ptm13l8DE8+PBP4OPnePG//RZbZ40d5x7UcmD3+OjvEe//BU6ZU6Q+WtH3uwkTS4xl8wSSSyjS7QM49s+uLOh6PlJgcTc5aUJ77V8nU4eV3jqZdCNDHXNyd04uni80NRKEsNNC8eL0X0MdfXKfElJvhJ+DGkIE6ryDuVMO8wCaXjmt6/okEZWGj+e/rRtR/1XM2Rf4cWTMw/g/OeP/v4bpSitZd+FqgSCLxpMy0bwt29DxwsXaZlVCQwjE+pxoA4Y0xnwXKBwRM0tVcHTZBJes1cmKs1oeKtkQi8/TFLTYDIjnTIVQ2wzTXoYpKsGKVUErXRhqmoaTFut5L9RO3YsIMri5YzAeBlJgiVRSXEJ2KgojKXgJeWoJohyRA1YooyIRVEKVZIopxitEY1CrQwUc6zYMbfjOoxidZxow43vX84RSfYpb4kWo5FhqNh8C4g2ccNXpilEKVECrFgfDZYgUvC3qpaAYRJVOwIhLglL0IQ1EoiyCNsq8UathoFnXBkaCJn3otw14wEA') format('woff2');
+}
+    text {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .pop-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    
+    .l-sq { animation: lPop 12s linear infinite; }
+    @keyframes lPop {
+      0%, 4% { opacity: 0; transform: scale(0.35); }
+      12%, 85% { opacity: 1; transform: scale(1); }
+      93%, 100% { opacity: 0; transform: scale(0.35); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="83" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+  <rect x="20" y="20" width="44" height="44" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+  <svg x="30" y="30" width="24" height="24" viewBox="0 0 24 24">
+    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#9A0B10"/>
+  </svg>
+  <text x="80" y="48" font-size="16" font-weight="700" fill="#1E0B0C">GitHub</text>
+  <rect class="pop-sq l-sq" x="244" y="37" width="9" height="9" rx="2" fill="#F08A80" style="animation-delay:0.12s"/><rect class="pop-sq l-sq" x="256" y="37" width="9" height="9" rx="2" fill="#E1141A" style="animation-delay:0.20s"/><rect class="pop-sq l-sq" x="268" y="37" width="9" height="9" rx="2" fill="#9A0B10" style="animation-delay:0.28s"/>
+  
+</svg>

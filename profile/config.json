@@ -1,0 +1,110 @@
+{
+  "username": "Prateekkp",
+  "name": "PRATEEK",
+  "role": "Data Scientist & Analyst building AI & data-driven solutions",
+  "location": "New Delhi, India",
+  "photo": "visuals/avatar.jpg",
+  "theme": {
+    "accent": "red",
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building AI-powered analytics & forecasting systems",
+      "date": "today"
+    },
+    {
+      "message": "learn: deep learning & LLM-powered SQL agents",
+      "date": "this week"
+    },
+    {
+      "message": "ship: TN Election Analysis & SnapBase CLI assistant",
+      "date": "last month"
+    },
+    {
+      "message": "init: started data science & ML journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "SQL",
+    "Java",
+    "Pandas",
+    "NumPy",
+    "Scikit-Learn",
+    "Power BI",
+    "Tableau",
+    "Streamlit",
+    "Flask",
+    "Git",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB"
+  ],
+  "projects": [
+    {
+      "name": "tn-election-analysis-2026",
+      "link": "https://github.com/Prateekkp/tn-election-analysis-2026",
+      "description": "AI-powered election intelligence platform for analyzing voter behavior, constituency dynamics, and electoral shifts.",
+      "language": "Python",
+      "tags": ["AI", "Analytics", "Streamlit"]
+    },
+    {
+      "name": "GridCast",
+      "link": "https://github.com/Team-NAVGATI/GridCast",
+      "description": "Deep learning energy forecasting platform delivering multi-horizon electricity demand predictions for smart grids.",
+      "language": "Python",
+      "tags": ["Deep Learning", "Time Series", "Energy"]
+    },
+    {
+      "name": "N-AIRS",
+      "link": "https://github.com/Prateekkp/N-AIRS",
+      "description": "Automated financial data pipeline with rule-based trade signals and a reporting layer for Power BI dashboards.",
+      "language": "Python",
+      "tags": ["Finance", "ETL", "Power BI"]
+    },
+    {
+      "name": "SnapBase",
+      "link": "https://github.com/Prateekkp/SnapBase",
+      "description": "Production-grade terminal AI SQL assistant using NVIDIA LLM with schema awareness and safety guardrails.",
+      "language": "Python",
+      "tags": ["LLM", "SQL", "CLI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/prateekkp/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Prateekkp",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/prateekkp/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:prateek@example.com",
+      "icon": "email"
+    }
+  ]
+}
