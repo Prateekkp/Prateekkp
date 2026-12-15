@@ -78,7 +78,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/prateeek_kp/"><picture>
+  <a href="https://www.instagram.com/prateekkp/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
     <img alt="Instagram profile link" src="profile/cards/link-1-light.svg" width="23%" />
@@ -93,7 +93,7 @@
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
     <img alt="LinkedIn profile link" src="profile/cards/link-3-light.svg" width="23%" />
   </picture></a>
-  <a href="mailto:prateekkumarprasad15@gmail.com"><picture>
+  <a href="mailto:prateek@example.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" />
     <img alt="Email profile link" src="profile/cards/link-4-light.svg" width="23%" />
