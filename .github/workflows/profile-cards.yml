@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
 jobs:
   build-cards:
     runs-on: ubuntu-latest
@@ -45,5 +49,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore: update profile SVG cards"
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}"
             git push
           fi
