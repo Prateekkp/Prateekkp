@@ -59,14 +59,14 @@
   <rect class="pop-sq stat-block" x="48" y="160" width="54" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.300s"/>
   <rect class="pop-sq stat-block" x="48" y="142" width="54" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.350s"/>
   <rect class="pop-sq stat-block" x="48" y="124" width="54" height="14" rx="3.5" fill="#FF5A5E" style="animation-delay:0.400s"/>
-  <text class="stat-num" x="75" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.450s">954</text>
+  <text class="stat-num" x="75" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.450s">957</text>
   <text x="75" y="310" text-anchor="middle" font-size="13" font-weight="400" fill="#A98F8B">Commits</text>
   <rect class="pop-sq stat-block" x="154" y="268" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.140s"/>
   <rect class="pop-sq stat-block" x="154" y="250" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.190s"/>
   <rect class="pop-sq stat-block" x="154" y="232" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.240s"/>
   <rect class="pop-sq stat-block" x="154" y="214" width="54" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.290s"/>
   <rect class="pop-sq stat-block" x="154" y="196" width="54" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.340s"/>
-  <text class="stat-num" x="181" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.390s">48</text>
+  <text class="stat-num" x="181" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.390s">42</text>
   <text x="181" y="310" text-anchor="middle" font-size="13" font-weight="400" fill="#A98F8B">PRs</text>
   <rect class="pop-sq stat-block" x="260" y="268" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.280s"/>
   <rect class="pop-sq stat-block" x="260" y="250" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.330s"/>
@@ -82,8 +82,7 @@
   <rect class="pop-sq stat-block" x="472" y="268" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.560s"/>
   <rect class="pop-sq stat-block" x="472" y="250" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.610s"/>
   <rect class="pop-sq stat-block" x="472" y="232" width="54" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.660s"/>
-  <rect class="pop-sq stat-block" x="472" y="214" width="54" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.710s"/>
-  <text class="stat-num" x="499" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.760s">17</text>
+  <text class="stat-num" x="499" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.710s">11</text>
   <text x="499" y="310" text-anchor="middle" font-size="13" font-weight="400" fill="#A98F8B">Repos</text>
   
 </svg>

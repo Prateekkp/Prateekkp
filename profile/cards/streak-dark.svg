@@ -430,10 +430,11 @@
   <rect class="pop-sq cal-sq" x="858" y="128" width="13" height="13" rx="3" fill="#9A1218" style="animation-delay:1.152s"/>
   <rect class="pop-sq cal-sq" x="858" y="144" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.167s"/>
   <rect class="pop-sq cal-sq" x="858" y="160" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.182s"/>
+  <rect class="pop-sq cal-sq" x="858" y="176" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.197s"/>
   
       <rect x="918" y="76" width="320" height="58" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <text x="934" y="100" font-size="12" font-weight="400" fill="#A98F8B">Total Contributions</text>
-      <text x="934" y="121" font-size="18" font-weight="700" fill="#FBF3EC">1026</text>
+      <text x="934" y="121" font-size="18" font-weight="700" fill="#FBF3EC">1017</text>
       <text x="1222" y="121" text-anchor="end" font-size="12" font-weight="400" fill="#A98F8B">Last 12 months</text>
 
       <rect x="918" y="146" width="320" height="58" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
