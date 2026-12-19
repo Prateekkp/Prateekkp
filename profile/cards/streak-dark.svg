@@ -431,6 +431,7 @@
   <rect class="pop-sq cal-sq" x="858" y="144" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.167s"/>
   <rect class="pop-sq cal-sq" x="858" y="160" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.182s"/>
   <rect class="pop-sq cal-sq" x="858" y="176" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.197s"/>
+  <rect class="pop-sq cal-sq" x="858" y="192" width="13" height="13" rx="3" fill="#24100F" style="animation-delay:1.212s"/>
   
       <rect x="918" y="76" width="320" height="58" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <text x="934" y="100" font-size="12" font-weight="400" fill="#A98F8B">Total Contributions</text>
