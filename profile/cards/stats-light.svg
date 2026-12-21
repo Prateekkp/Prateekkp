@@ -59,7 +59,7 @@
   <rect class="pop-sq stat-block" x="48" y="160" width="54" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.300s"/>
   <rect class="pop-sq stat-block" x="48" y="142" width="54" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.350s"/>
   <rect class="pop-sq stat-block" x="48" y="124" width="54" height="14" rx="3.5" fill="#9A0B10" style="animation-delay:0.400s"/>
-  <text class="stat-num" x="75" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.450s">958</text>
+  <text class="stat-num" x="75" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.450s">957</text>
   <text x="75" y="310" text-anchor="middle" font-size="13" font-weight="400" fill="#7A5E5A">Commits</text>
   <rect class="pop-sq stat-block" x="154" y="268" width="54" height="14" rx="3.5" fill="#F7C6BF" style="animation-delay:0.140s"/>
   <rect class="pop-sq stat-block" x="154" y="250" width="54" height="14" rx="3.5" fill="#F7C6BF" style="animation-delay:0.190s"/>
